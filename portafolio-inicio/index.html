@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<!--
+  MI PORTAFOLIO · Sábado 1
+
+  Esto es un comentario: el navegador NO lo muestra. Son notas para ti.
+  Vamos a llenar este archivo paso a paso en la clase.
+
+  Reglas para que todo funcione:
+  - Cada vez que cambies algo: Ctrl+S para guardar y F5 en el navegador.
+  - Casi todas las etiquetas se abren y se cierran: <h1> ... </h1>
+  - Los nombres de archivo en minúsculas y sin espacios ni acentos.
+  - Tus imágenes van dentro de la carpeta "imagenes"mm.
+-->
+<html lang="es">
+
+<head>
+  <!-- Lo que va en <head> no se ve en la página: es configuración -->
+  <meta charset="UTF-8"> <!-- para que se vean los acentos y la ñ -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- para que funcione en celular -->
+
+  <!-- PASO 1: cambia "Mi portafolio" por tu nombre. Es el texto de la pestaña del navegador -->
+  <title>Pedro Isaac Avalos Olvera</title>
+
+</head>
+
+<body>
+  <!-- Lo que va en <body> sí se ve en la página -->
+
+  <!-- Si ves esta frase en Chrome, tu página ya funciona. La borramos en el paso 2 -->
+  <header id="inicio">
+    <h1>
+      Pedro Isaac Avalos Olvera
+    </h1>
+    <p>
+      Hola mucho gusto, algo de lo que me gusta mucho son los juegos de supervivencia como 
+      <a href="https://hytale.com" target="_blank">este</a> o bueno tambien shooter onlin como 
+      <a href="https://play.xbox.com/products/BT5P2X999VH2/fortnite" target="_blank" alt="juego Chido 1">este</a> y porque no juegos de navegadores como 
+      <a href="https://agar.io/#ffa" target="_blank">este</a> tambien son divertidos xD.
+    </p>
+ 
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#trabajos">Trabajos</a>
+      <a href="#contacto">Contactos</a>
+      <a href="#pie">Pie de pagina</a>
+    </nav>
+  </header>
+  <!--
+    PASO 2: ENCABEZADO
+    Primero borra la línea de arriba que dice "¡Si puedes leer esto...!"
+    Va dentro de <header id="inicio"> ... </header>
+    - <h1> con tu nombre
+    - <p> con una frase sobre ti (qué haces, qué te gusta)
+    - <nav> con 3 enlaces: <a href="#inicio">, <a href="#trabajos"> y <a href="#contacto">
+      (si haces la sección "Sobre mí", agrega también <a href="#sobre-mi">)
+      El # lleva a la sección que tenga ese id en esta misma página.
+  -->
+  <main>
+    <!-- <main> guarda el contenido principal de la página -->
+      <section id="trabajos">
+        <h2>TRABAJOS</h2>
+
+        <article>
+          <img src="imagenes/cat-ai.gif" alt="Soy un gato y te golpeo">
+          <h3>HOLA MUNDOOOOOOOO¡¡¡¡</h3>
+          <p>este es mi primera pagina y tengo que decir esto....... !!!!HOLA MUNDOOOOOOOO¡¡¡¡</p>
+        </article>
+
+        <article>
+          <img src="imagenes/Gato-Gorro.gif" alt="Trabajando duro, es la unica forma">
+          <h3>Trabajando</h3>
+          <p>Asi estoy yo decidiendo mi proximo gran proyecto, que cuantos llevo, nada aun.... pero habra se los aseguro</p>
+        </article>
+
+        <article>
+          <img src="imagenes/Juego.gif" alt="Futuro juegos a lo ¡¡¡¡¡zelda!!!!">
+          <h3>-- Futuros proyectos? --</h3>
+          <p>Claro, eso sí, quisiera crear un juego como los clasicos de gameboy de zelda, como "the link to the past"</p>
+        </article>
+      </section>
+
+      <section id="contacto">
+        <form id="contacto">
+          <h2>COMENTARIOS</h2>
+          <label> NOMBRE <input type="text"></label>
+          <label> CORREO <input type="email"></label>
+          <label> COMENTARIOS </label> <textarea> </textarea>
+          <button> ENVIAR </button>
+        </form>
+      </section>
+    <!--
+      PASO 3: TRABAJOS
+      Va dentro de <section id="trabajos"> ... </section>
+      - <h2> con el título de la sección
+      - 3 <article>, uno por cada trabajo. Cada uno lleva:
+          <img src="imagenes/trabajo-1.svg" alt="describe la imagen">
+          <h3> con el nombre del proyecto
+          <p> con una descripción corta
+      El alt es lo que lee una persona que no puede ver la imagen. Descríbela bien.
+      Truco: haz el primer <article>, cópialo y pégalo dos veces, y cambia los textos.
+    -->
+
+
+    <!--
+      PASO 4: CONTACTO
+      Va dentro de <section id="contacto"> ... </section>
+      - <h2> con el título
+      - <form> con:
+          <label> + <input type="text">   para el nombre
+          <label> + <input type="email">  para el correo
+          <label> + <textarea>            para el mensaje
+          <button> para enviar
+      Por ahora el formulario no envía nada: solo es la estructura.
+    -->
+
+
+  </main>
+  <footer id="pie">
+    <p>© 2026 Pedro Isaac Avalos Olvera</p>
+    <a href="https://github.com/PsIsaac-crypto" target="_blank"><img src="imagenes/cat-cat-dance.gif" alt="Mi GitHub"></a>
+  </footer>
+  <!--
+    PASO 5: PIE DE PÁGINA
+    Va dentro de <footer> ... </footer>
+    - <p> con el año y tu nombre: © 2026 Tu nombre
+    - Enlaces a tus redes (Behance, Instagram, LinkedIn) con target="_blank"
+      para que se abran en otra pestaña.
+  -->
+
+
+</body>
+</html>
